@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Language Selection Survey</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 50px;
+        }
+        h2 {
+            color: #333;
+        }
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+        li {
+            margin: 15px 0;
+        }
+        a {
+            text-decoration: none;
+            font-size: 20px;
+            padding: 10px 20px;
+            color: #fff;
+            background-color: #4CAF50;
+            border-radius: 5px;
+        }
+        a:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+<body>
+    <h2>Please choose your language to start the survey:</h2>
+    <ul>
+        <li><a href="https://forms.gle/391TNzcxCtQWvqsB9" target="_blank">🇬🇧 English</a></li>
+        <li><a href="https://forms.gle/PLACEHOLDER_CHINESE" target="_blank">🇨🇳 中文</a></li>
+        <li><a href="https://forms.gle/PLACEHOLDER_SPANISH" target="_blank">🇪🇸 Español</a></li>
+        <li><a href="https://forms.gle/PLACEHOLDER_FRENCH" target="_blank">🇫🇷 Français</a></li>
+        <li><a href="https://forms.gle/PLACEHOLDER_GERMAN" target="_blank">🇩🇪 Deutsch</a></li>
+        <li><a href="https://forms.gle/PLACEHOLDER_JAPANESE" target="_blank">🇯🇵 日本語</a></li>
+    </ul>
+</body>
+</html>
+
